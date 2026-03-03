@@ -1,8 +1,17 @@
 # Salut, moi c'est Wassim ! 👋
 
-### 🚀 Développeur Fullstack Freelance | Fondateur de **JC-Corp**
+### 🚀 Fondateur de **JC-Corp** | Développeur Fullstack Freelance (**Wassidev**)
 
-Passionné par l'architecture logicielle et l'entrepreneuriat, j'accompagne mes clients dans la création de solutions numériques robustes. Mon parcours à l'**École 42** m'a forgé une rigueur technique et une capacité d'adaptation que je mets au service de **JC-Corp**.
+Je suis un développeur passionné par l'architecture logicielle et l'entrepreneuriat. À travers **JC-Corp**, je gère un écosystème de projets variés, tandis que **Wassidev** est mon entité dédiée à l'accompagnement de mes clients en freelance.
+
+---
+
+### 🏢 L'écosystème JC-Corp & Projets
+
+* **JC-Corp** : Groupe regroupant plusieurs plateformes et services numériques.
+    * 🎮 **JeuxCracks.fr** : Plateforme communautaire dédiée au gaming.
+* **Wassidev** : Mon entreprise de freelance pour le développement sur mesure et le consulting.
+* **🎓 École 42** : Formation d'excellence centrée sur l'algorithmie et le peer-learning.
 
 ---
 
@@ -13,42 +22,39 @@ Passionné par l'architecture logicielle et l'entrepreneuriat, j'accompagne mes 
 | **Langages** | C, C++, JavaScript, TypeScript, Python |
 | **Frontend** | React, Next.js, Tailwind CSS |
 | **Backend** | Node.js, PostgreSQL, Docker |
-| **Mobile** | Développement d'applications hybrides |
+| **Outils** | Git, Linux (Debian/Arch), CI/CD |
 
 ---
 
-### 💼 JC-Corp & Projets
-
-* **JC-Corp** : Expertise en développement sur mesure et transformation digitale.
-* **Wassidev** : Mon portfolio de projets et experiences.
-* **Ecole 42** : Une base solide en algorithmie et système.
-
----
-
-### 📊 Mes Statistiques GitHub
+### 📊 Activité GitHub
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Wasmata&show_icons=true&theme=dark&hide_border=true" alt="Stats de Wasmata" />
+  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=Wasmata&show_icons=true&theme=tokyonight" alt="Stats de Wasmata" />
   <br>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Wasmata&layout=compact&theme=dark&hide_border=true" alt="Langages les plus utilisés" />
+  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Wasmata&layout=compact&theme=tokyonight" alt="Langages les plus utilisés" />
 </p>
 
 ---
 
-### 🌐 Me contacter & Suivre mon travail
+### 🌐 Me contacter & Liens utiles
 
 <p align="center">
   <a href="https://www.linkedin.com/in/wassim-maataoui-113395267">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="https://www.wassidev.fr/">
-    <img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio" />
+    <img src="https://img.shields.io/badge/Wassidev_Freelance-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="https://jeuxcracks.fr">
+    <img src="https://img.shields.io/badge/JeuxCracks.fr-7289DA?style=for-the-badge&logo=discord&logoColor=white" alt="JeuxCracks" />
   </a>
   <a href="mailto:contact@wassidev.fr">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
 
+---
+
 <p align="center">
-  <em>"Le code est un art, la performance est un devoir."</em>
+  <em>"Apprendre à apprendre, la philosophie de 42 au service de vos projets."</em>
 </p>
