@@ -21,7 +21,7 @@ Je suis un développeur passionné par l'architecture logicielle et l'entreprene
 | :--- | :--- |
 | **Langages** | C, C++, JavaScript, TypeScript, Python |
 | **Frontend** | React, Next.js, Tailwind CSS |
-| **Backend** | Node.js, PostgreSQL, Docker |
+| **Backend** | Node.js, PostgreSQL, Docker, Django |
 | **Outils** | Git, Linux (Debian/Arch), CI/CD |
 
 ---
