@@ -26,12 +26,12 @@ Je suis un développeur passionné par l'architecture logicielle et l'entreprene
 
 ---
 
-### 📊 Activité GitHub
+### 📊 Statistiques d'activité (Incluant Projets Privés 🔒)
 
 <p align="center">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=Wasmata&show_icons=true&theme=tokyonight" alt="Stats de Wasmata" />
+  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=Wasmata&show_icons=true&theme=tokyonight&count_private=true&hide_border=true" alt="Stats de Wasmata" />
   <br>
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Wasmata&layout=compact&theme=tokyonight" alt="Langages les plus utilisés" />
+  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Wasmata&layout=compact&theme=tokyonight&count_private=true&hide_border=true" alt="Langages les plus utilisés" />
 </p>
 
 ---
