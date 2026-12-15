@@ -1,60 +1,22 @@
-# Salut, moi c'est Wassim ! 👋
+# Wassim Maataoui
 
-### 🚀 Fondateur de **JC-Corp** | Développeur Fullstack Freelance (**Wassidev**)
+**Développeur full-stack à dominante backend · Python/Django · Vue/Nuxt · Linux/Docker**
 
-Je suis un développeur passionné par l'architecture logicielle et l'entrepreneuriat. À travers **JC-Corp**, je gère un écosystème de projets variés, tandis que **Wassidev** est mon entité dédiée à l'accompagnement de mes clients en freelance.
+Je conçois des API REST et des interfaces web, puis je déploie et maintiens les applications. Mes projets personnels m’ont amené de la conception à la production, avec une attention particulière aux données, aux tests et à l’exploitation.
 
----
+Basé en Île-de-France. Ouvert à un poste ou à une mission en développement backend/full-stack ou en DevOps junior.
 
-### 🏢 L'écosystème JC-Corp & Projets
+## Projets sélectionnés
 
-* **JC-Corp** : Groupe regroupant plusieurs plateformes et services numériques.
-    * 🎮 **JeuxCracks.fr** : Plateforme communautaire dédiée au gaming.
-* **Wassidev** : Mon entreprise de freelance pour le développement sur mesure et le consulting.
-* **🎓 École 42** : Formation d'excellence centrée sur l'algorithmie et le peer-learning.
+- **Plateforme web communautaire** : API Django REST Framework, interface Vue/Nuxt et base PostgreSQL. Modélisation des données, optimisation de requêtes et maintenance en production.
+- **Infrastructure d’hébergement** : administration de serveurs Linux et de machines virtuelles avec Proxmox/KVM ; déploiement d’applications avec Docker, Compose et Dokploy.
+- **Application desktop** : client Electron/Vue relié à une API REST, avec profils et bibliothèque utilisateur.
+- **[Minishell](https://github.com/Wasmata/minishell)** et **[Push Swap](https://github.com/Wasmata/Push_swap)** : projets en C réalisés à l’École 42, sur les processus Unix et les algorithmes de tri.
 
----
+## Technologies principales
 
-### 🛠 Mon Stack Technique
+- **Backend** : Python, Django, Django REST Framework, PostgreSQL, SQL, API REST
+- **Frontend** : Vue.js, Nuxt, TypeScript, JavaScript
+- **Infrastructure** : Linux, Docker Compose, Proxmox/KVM, Dokploy, Git, CI/CD
 
-| Domaine | Technologies |
-| :--- | :--- |
-| **Langages** | C, C++, JavaScript, TypeScript, Python |
-| **Frontend** | React, Next.js, Tailwind CSS |
-| **Backend** | Node.js, PostgreSQL, Docker, Django |
-| **Outils** | Git, Linux (Debian/Arch), CI/CD |
-
----
-
-### 📊 Statistiques d'activité (Incluant Projets Privés 🔒)
-
-<p align="center">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=Wasmata&show_icons=true&theme=tokyonight&count_private=true&hide_border=true" alt="Stats de Wasmata" />
-  <br>
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Wasmata&layout=compact&theme=tokyonight&count_private=true&hide_border=true" alt="Langages les plus utilisés" />
-</p>
-
----
-
-### 🌐 Me contacter & Liens utiles
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/wassim-maataoui-113395267">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://www.wassidev.fr/">
-    <img src="https://img.shields.io/badge/Wassidev_Freelance-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio" />
-  </a>
-  <a href="https://jeuxcracks.fr">
-    <img src="https://img.shields.io/badge/JeuxCracks.fr-7289DA?style=for-the-badge&logo=discord&logoColor=white" alt="JeuxCracks" />
-  </a>
-  <a href="mailto:contact@wassidev.fr">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-</p>
-
----
-
-<p align="center">
-  <em>"Apprendre à apprendre, la philosophie de 42 au service de vos projets."</em>
-</p>
+[Me contacter sur LinkedIn](https://www.linkedin.com/in/wassim-maataoui/)
